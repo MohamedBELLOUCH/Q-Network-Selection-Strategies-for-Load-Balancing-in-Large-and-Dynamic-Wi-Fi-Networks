@@ -1,0 +1,13 @@
+numpy
+scipy
+joblib
+scikit-learn
+ortools
+matplotlib
+pandas
+deap
+shapely
+celluloid
+ipython
+tqdm
+torch
